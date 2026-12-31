@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment secrets
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Build files
+dist/
+**/dist/
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Development backups
+*.backup
+*.security-backup
+*.lazy-backup
+*.before-*
+*.accessibility-backup
+ui-backup-before-redesign/
+
+# Editor and OS files
+.DS_Store
+.vscode/
+.idea/

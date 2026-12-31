@@ -1,0 +1,86 @@
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
+
+.app-shell {
+  min-height: 100vh;
+  background: #f8fafc;
+  color: #172033;
+}
+
+.app-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.app-container {
+  width: min(1200px, 92%);
+  margin: 0 auto;
+}
+
+.app-main {
+  min-height: 75vh;
+  padding: 32px 0 56px;
+}
+
+.app-footer {
+  padding: 24px;
+  text-align: center;
+  color: #64748b;
+  font-size: 14px;
+  border-top: 1px solid #e2e8f0;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+
+
+.placeholder-page {
+  min-height: 65vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 20px;
+  background: #ffffff;
+  border: 1px solid #e5eaf2;
+  border-radius: 20px;
+}
+
+.placeholder-icon {
+  font-size: 48px;
+  margin-bottom: 18px;
+}
+
+.placeholder-label {
+  color: #2563eb;
+  background: #eff6ff;
+  padding: 7px 14px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.placeholder-page h1 {
+  margin-top: 18px;
+  color: #172033;
+  font-size: 30px;
+}
+
+.placeholder-page p {
+  max-width: 480px;
+  margin-top: 12px;
+  color: #64748b;
+  line-height: 1.7;
+}
